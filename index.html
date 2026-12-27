@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Калькулятор</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><rect width=%2232%22 height=%2232%22 rx=%224%22 fill=%22%230078d4%22/><path d=%22M8 9h16v14H8zM11 12h10M11 16h2m3 0h2m3 0h-1M11 20h2m3 0h2m3 0h-1%22 fill=%22none%22 stroke=%22white%22 stroke-width=%221.5%22/></svg>" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="window" id="window">
+      <header class="titlebar">
+        <button class="menu-button" id="menuButton" aria-label="Открыть меню">
+          <span></span><span></span><span></span>
+        </button>
+        <h1>Калькулятор</h1>
+        <div class="window-controls" aria-hidden="true">
+          <button id="minimizeWindow">—</button>
+          <button id="maximizeWindow">□</button>
+          <button class="close" id="closeWindow">×</button>
+        </div>
+      </header>
+
+      <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+          <span>Режим</span>
+        </div>
+        <button class="nav-item active" data-mode="standard">
+          <svg viewBox="0 0 24 24"><path d="M4 3h16v18H4zM7 7h10M7 11h2m2 0h2m2 0h2M7 15h2m2 0h2m2 0h2M7 18h2m2 0h2m2 0h2"/></svg>
+          Обычный
+        </button>
+        <button class="nav-item" data-mode="scientific">
+          <svg viewBox="0 0 24 24"><path d="M4 19h16M7 16l3-4 3 2 4-8"/><circle cx="17" cy="6" r="1.5"/></svg>
+          Инженерный
+        </button>
+        <button class="nav-item" data-mode="bmi">
+          <svg viewBox="0 0 24 24"><path d="M12 4a8 8 0 1 0 8 8h-8V4zm3-1v6h6"/><circle cx="12" cy="12" r="2"/></svg>
+          ИМТ
+        </button>
+        <button class="nav-item" data-mode="converter">
+          <svg viewBox="0 0 24 24"><path d="M5 8h14l-3-3m3 3-3 3M19 16H5l3 3m-3-3 3-3"/></svg>
+          Конвертер
+        </button>
+      </aside>
+
+      <section class="calculator" id="calculator">
+        <div class="mode-heading">
+          <span id="modeName">Обычный</span>
+          <button class="history-button" id="historyButton" aria-label="История">
+            <svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8m0-5v5h5M12 7v5l3 2"/></svg>
+          </button>
+        </div>
+
+        <div class="display" id="display">
+          <div class="expression" id="expression"></div>
+          <div class="result" id="result">0</div>
+        </div>
+
+        <div class="keypad" id="keypad"></div>
+      </section>
+
+      <aside class="history-panel" id="historyPanel">
+        <div class="history-header">
+          <strong>Журнал</strong>
+          <button id="closeHistory">×</button>
+        </div>
+        <div class="history-list" id="historyList">
+          <div class="history-empty">Здесь будет история вычислений</div>
+        </div>
+        <button class="clear-history" id="clearHistory" aria-label="Очистить историю">
+          <svg viewBox="0 0 24 24"><path d="M3 6h18M8 6V3h8v3m-9 0 1 15h8l1-15M10 10v7m4-7v7"/></svg>
+        </button>
+      </aside>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
