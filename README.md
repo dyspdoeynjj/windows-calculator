@@ -13,7 +13,7 @@
 
 ## Установка
 
-Скачайте установщик из раздела Releases и запустите `Windows Calculator-1.0.0-x64.exe`.
+Скачайте установщик из [GitHub Release](https://github.com/dyspdoeynjj/windows-calculator/releases/latest) и запустите `Windows Calculator-1.0.0-x64.exe`.
 
 ## Разработка
 
